@@ -1,0 +1,35 @@
+/* @import url() FONT IMPORTS MUST ALWAYS BE AT THE VERY TOP OF THIS FILE, ABOVE THE TAILWIND IMPORTS — DO NOT DELETE THIS COMMENT */
+/* @import url('https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap'); */
+
+/* CRITICAL: THE FOLLOWING TAILWIND IMPORTS MUST NEVER BE DELETED OR REORDERED — DO NOT DELETE THIS COMMENT */
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+/* END TAILWIND IMPORTS — ALL OTHER CSS MUST GO BELOW THIS LINE */
+
+@theme {
+  --font-sans: "Vazirmatn Variable";
+}
+:root {
+  --color-sage: #8B9D83;
+  --color-lavender: #B8A8C9;
+  --color-cream: #F5F1E8;
+  --color-terracotta: #D4A59A;
+  --color-mood-very-sad: #E57373;
+  --color-mood-sad: #FFB74D;
+  --color-mood-neutral: #FFF59D;
+  --color-mood-happy: #81C784;
+  --color-mood-very-happy: #4DB6AC;
+}
+body {
+  font-family: "Vazirmatn Variable", 'Inter', sans-serif;
+  background: linear-gradient(135deg, #F5F1E8 0%, #E8DFD0 100%);
+  min-height: 100vh;
+}
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Vazirmatn Variable", 'Fraunces', serif;
+}
+.font-serif {
+  font-family: "Vazirmatn Variable", 'Fraunces', serif !important;
+}
